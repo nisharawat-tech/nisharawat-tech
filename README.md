@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**nisharawat-tech/nisharawat-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Nisha Rawat! 👋
 
-Here are some ideas to get you started:
+🎓 Final-year B.Tech Information Technology Student  
+💻 Aspiring Python Developer  
+🤖 Interested in AI, Machine Learning & Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- Currently pursuing B.Tech in Information Technology at Silver Oak University, Ahmedabad.
+- Interested in Python development and backend technologies.
+- Exploring AI, Machine Learning and full-stack web development.
+- Building academic and personal projects to improve my technical skills.
+
+## Technical Skills
+- **Programming Languages:** Python, JavaScript, PHP
+- **Web Technologies:** HTML, CSS, React.js, Node.js, Express.js
+- **Databases:** MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code
+
+## Connect With Me
+- **LinkedIn:** [Nisha Rawat](https://www.linkedin.com/in/nisharawat-tech/)
